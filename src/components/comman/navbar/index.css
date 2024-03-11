@@ -5,3 +5,21 @@
     rgb(6, 5, 43) 70%
   );
 }
+
+.bg-mob-menu {
+  background-color: #1d1d12;
+  background-image: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 1) 0%,
+    rgb(6, 5, 43) 100%
+  );
+}
+
+.hover-effect {
+  /* Set initial text color to white */
+  color: white;
+  /* Add shadow for better visibility */
+  text-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+  /* Transition duration for smooth effect */
+  transition: color 0.2s ease-in-out;
+}

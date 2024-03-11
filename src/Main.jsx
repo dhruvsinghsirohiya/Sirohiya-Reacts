@@ -4,7 +4,7 @@ import Home from "./pages/home/Home";
 
 const Main = () => {
   return (
-    <div className="text-white">
+    <div className="">
       <Navbar />
       <Home />
     </div>
