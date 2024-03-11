@@ -1,0 +1,14 @@
+import React from "react";
+import Navbar from "./components/comman/navbar/Navbar";
+import Home from "./pages/home/Home";
+
+const Main = () => {
+  return (
+    <div className="text-white">
+      <Navbar />
+      <Home />
+    </div>
+  );
+};
+
+export default Main;
