@@ -4,7 +4,7 @@ import Home from "./pages/home/Home";
 
 const Main = () => {
   return (
-    <div className="">
+    <div className="container mx-auto">
       <Navbar />
       <Home />
     </div>

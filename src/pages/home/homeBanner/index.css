@@ -9,7 +9,17 @@
   font-weight: 500;
   font-style: normal;
 }
+.home-banner {
+  background-image: linear-gradient(
+    111.4deg,
+    rgb(6, 5, 43) 0%,
+    rgba(0, 0, 0, 1) 100%
+  );
+}
 
+.banner-shadow {
+  box-shadow: 5px 5px 100px rgba(225, 225, 225, 0.3);
+}
 /* .waves {
   position: relative;
   width: 100%;
