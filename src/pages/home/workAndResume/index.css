@@ -1,0 +1,18 @@
+.work-overlay {
+  background-color: rgba(0, 0, 0, 0.3);
+  transition: 250ms ease-in;
+}
+
+.work-overlay:hover {
+  background-color: rgba(225, 225, 225, 0.1);
+}
+
+.dropdown-content {
+  display: none;
+  box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+
+.work-overlay:hover .dropdown-content {
+  display: block;
+}

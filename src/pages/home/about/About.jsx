@@ -9,7 +9,7 @@ const About = () => {
     address: " Dausa, Rajasthan, India",
   };
   return (
-    <div className="w-full py-24">
+    <div id="about" className="w-full py-24">
       <div className="container gap-10 flex justify-between mx-auto">
         <div className="w-[52%]">
           <div className="text-[25px] py-3  text-gray-500">Introduction</div>

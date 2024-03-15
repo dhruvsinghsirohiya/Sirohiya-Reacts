@@ -37,7 +37,7 @@ const Navbar = () => {
     <nav className={` w-full`}>
       <div
         className={`flex px-3 z-[9] ${
-          scrolling ? "  bg-white mx-auto fixed md:rounded-b-xl" : ""
+          scrolling ? "bg-hot-nav mx-auto fixed md:rounded-b-xl" : ""
         } items-center container mx-auto duration-300 justify-between`}
       >
         <div className="flex cursor-pointer items-center">
@@ -48,21 +48,36 @@ const Navbar = () => {
             scrolling ? "text-black" : "text-white"
           }  gap-8 font-semibold`}
         >
-          <li className="cursor-pointer  hover:text-yellow-500 duration-200">
+          <a
+            href="#about"
+            className="cursor-pointer  hover:text-yellow-500 duration-200"
+          >
             About
-          </li>
-          <li className="cursor-pointer hover:text-yellow-500 duration-200 ">
+          </a>
+          <a
+            href="#resume"
+            className="cursor-pointer hover:text-yellow-500 duration-200 "
+          >
             Resume
-          </li>
-          <li className="cursor-pointer hover:text-yellow-500 duration-200 ">
+          </a>
+          <a
+            href="#work"
+            className="cursor-pointer hover:text-yellow-500 duration-200 "
+          >
             Work
-          </li>
-          <li className="cursor-pointer hover:text-yellow-500 duration-200 ">
+          </a>
+          <a
+            href="#project"
+            className="cursor-pointer hover:text-yellow-500 duration-200 "
+          >
             Project
-          </li>
-          <li className="cursor-pointer hover:text-yellow-500 duration-200 ">
+          </a>
+          <a
+            href="#contact"
+            className="cursor-pointer hover:text-yellow-500 duration-200 "
+          >
             Contact
-          </li>
+          </a>
         </ul>
         <HiMiniBars3BottomRight
           className="text-[30px] cursor-pointer md:hidden"
