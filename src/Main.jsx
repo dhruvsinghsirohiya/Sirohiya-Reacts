@@ -1,6 +1,6 @@
 import React from "react";
 import Navbar from "./components/comman/navbar/Navbar";
-import Home from "./pages/home/Home";
+import Home from "./components/pages/home/Home";
 
 const Main = () => {
   return (

@@ -1,0 +1,11 @@
+.home-banner {
+  background-image: linear-gradient(
+    111.4deg,
+    rgb(6, 5, 43) 0%,
+    rgba(0, 0, 0, 1) 100%
+  );
+}
+
+.bg-gray-overlay {
+  background-color: rgba(255, 255, 255, 0.06);
+}

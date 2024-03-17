@@ -3,7 +3,7 @@ import "./index.css";
 import frontendev from "./workAndResumeImg/software-developer.png";
 import webdev from "./workAndResumeImg/web-design (1).png";
 import backenddev from "./workAndResumeImg/web-development.png";
-import webDes from "./workAndResumeImg/web-design (1).png";
+import webDes from "./workAndResumeImg//ux-design.png";
 const WorkAndResume = () => {
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
 
@@ -35,9 +35,9 @@ const WorkAndResume = () => {
 
   return (
     <div className="py-10">
-      <div id="resume" className="flex justify-between items-center py-10 ">
+      <div id="work" className="flex justify-between items-center py-10 ">
         <div className="text-[40px] text-yellow-500 font-semibold">
-          My Skills
+          My Specializations & Services
         </div>
         <div
           className="work-overlay border cursor-pointer hover:border-yellow-500 ms-3 font-bold text-[18px] rounded-md px-6 py-2.5"
@@ -52,7 +52,7 @@ const WorkAndResume = () => {
           )}
         </div>
       </div>
-      <div id="work" className=" flex justify-between py-4">
+      <div className=" flex justify-between py-4">
         {workData.map((item, index) => {
           return (
             <div

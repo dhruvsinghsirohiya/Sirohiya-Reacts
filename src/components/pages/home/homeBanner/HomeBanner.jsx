@@ -4,7 +4,7 @@ import "./index.css";
 
 const HomeBanner = () => {
   const [text, setText] = useState("");
-  const words = ["Web Developer", "MernStack Developer", ""];
+  const words = ["Web Developer", "MernStack Developer", "Full Stack Developer"];
   const [index, setIndex] = useState(0);
 
   useEffect(() => {

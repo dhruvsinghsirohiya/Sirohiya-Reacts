@@ -2,13 +2,15 @@ import React from "react";
 import HomeBanner from "./homeBanner/HomeBanner";
 import About from "./about/About";
 import WorkAndResume from "./workAndResume/WorkAndResume";
+import Education from "./education/Education";
 
 const Home = () => {
   return (
     <div>
       <HomeBanner />
-      <About/>
-      <WorkAndResume/>
+      <About />
+      <WorkAndResume />
+      <Education />
     </div>
   );
 };
