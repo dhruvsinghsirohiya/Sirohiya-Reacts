@@ -34,11 +34,11 @@ const Navbar = () => {
   };
 
   return (
-    <nav className={` w-full`}>
+    <nav className=" w-[100%]">
       <div
-        className={`flex px-3 z-[9] ${
-          scrolling ? "bg-hot-nav mx-auto fixed md:rounded-b-xl" : ""
-        } items-center container mx-auto duration-300 justify-between`}
+        className={`flex w-[95%] mx-auto px-3 z-[9] ${
+          scrolling ? "bg-hot-nav left-[2.5%] right-[2.5%] fixed md:rounded-b-xl" : ""
+        } items-center duration-300 justify-between`}
       >
         <div className="flex cursor-pointer items-center">
           <img src={logo} className="w-[70px] md:w-[80px]" alt="" />
@@ -55,16 +55,16 @@ const Navbar = () => {
             About
           </a>
           <a
-            href="#resume"
-            className="cursor-pointer hover:text-yellow-500 duration-200 "
-          >
-            Resume
-          </a>
-          <a
             href="#work"
             className="cursor-pointer hover:text-yellow-500 duration-200 "
           >
             Work
+          </a>
+          <a
+            href="#resume"
+            className="cursor-pointer hover:text-yellow-500 duration-200 "
+          >
+            Resume
           </a>
           <a
             href="#project"

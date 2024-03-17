@@ -3,14 +3,18 @@ import HomeBanner from "./homeBanner/HomeBanner";
 import About from "./about/About";
 import WorkAndResume from "./workAndResume/WorkAndResume";
 import Education from "./education/Education";
+import GetInTouch from "./getInTouch/GetInTouch";
 
 const Home = () => {
   return (
     <div>
-      <HomeBanner />
-      <About />
-      <WorkAndResume />
-      <Education />
+      <div className="container mx-auto">
+        <HomeBanner />
+        <About />
+        <WorkAndResume />
+        <Education />
+      </div>
+      <GetInTouch />
     </div>
   );
 };
