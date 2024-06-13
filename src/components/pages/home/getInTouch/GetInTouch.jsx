@@ -10,7 +10,7 @@ const GetInTouch = () => {
         </div>
         <div className="flex text-[#06052B] justify-between">
           <div className="flex w-[48%] flex-col ">
-            <label htmlFor="name" className="font-semibold mb-2 ">
+            <label htmlFor="name" className="font-semibold text-white mb-2 ">
               Your Name
             </label>
             <input
@@ -23,11 +23,13 @@ const GetInTouch = () => {
             />
           </div>
           <div className="flex w-[48%] flex-col">
-            <label htmlFor="name" className="font-semibold mb-2 ">
-              Your Name
+            <label htmlFor="email" className="font-semibold text-white mb-2 ">
+              Your Email
             </label>
             <input
               type="email"
+              name="email"
+              id="email"
               className=" bg-input rounded-md outline-none p-2"
               placeholder="What's your email address ?"
               required

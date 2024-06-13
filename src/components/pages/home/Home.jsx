@@ -7,15 +7,15 @@ import GetInTouch from "./getInTouch/GetInTouch";
 
 const Home = () => {
   return (
-    <div>
+    <>
       <div className="container mx-auto">
         <HomeBanner />
         <About />
         <WorkAndResume />
         <Education />
+        <GetInTouch />
       </div>
-      <GetInTouch />
-    </div>
+    </>
   );
 };
 
