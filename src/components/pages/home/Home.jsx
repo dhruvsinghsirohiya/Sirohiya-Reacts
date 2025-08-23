@@ -1,8 +1,8 @@
 import React from "react";
 import HomeBanner from "./homeBanner/HomeBanner";
 import About from "./about/About";
-import WorkAndResume from "./workAndResume/WorkAndResume";
-import Education from "./education/Education";
+import WorkAndPromotion from "./workAndResume/WorkAndResume";
+import SirohiyaReactsStats from "./education/Education";
 
 const Home = () => {
   return (
@@ -10,8 +10,8 @@ const Home = () => {
       <div className="container mx-auto">
         <HomeBanner />
         <About />
-          <WorkAndResume />
-        <Education />
+        <WorkAndPromotion/>
+        <SirohiyaReactsStats/>
       
       </div>
     </>
