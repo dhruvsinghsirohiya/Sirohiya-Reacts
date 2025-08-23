@@ -3,7 +3,6 @@ import HomeBanner from "./homeBanner/HomeBanner";
 import About from "./about/About";
 import WorkAndResume from "./workAndResume/WorkAndResume";
 import Education from "./education/Education";
-import GetInTouch from "./getInTouch/GetInTouch";
 
 const Home = () => {
   return (
@@ -11,9 +10,9 @@ const Home = () => {
       <div className="container mx-auto">
         <HomeBanner />
         <About />
-        <WorkAndResume />
+          <WorkAndResume />
         <Education />
-        <GetInTouch />
+      
       </div>
     </>
   );

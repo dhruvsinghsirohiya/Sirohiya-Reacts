@@ -3,7 +3,6 @@ import Main from "./Main";
 import Shery from "sheryjs";
 
 const App = () => {
-  Shery.mouseFollower();
 
   return (
     <div className="text-white">
